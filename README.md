@@ -33,4 +33,5 @@ I'm a student at the American University of Phnom Penh, in an IT Management and 
 <p align="center">
   <a href="https://sang-sokewin.github.io/sang-sokewin-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/sokewin-sang-a9b0a2340"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:sokewinsang@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
