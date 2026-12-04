@@ -1,5 +1,4 @@
 <h2 align="center">Web, AI & Automation · IT and Computer Science Student</h2>
-<p align="center"><b>Open to internships</b></p>
 
 <br>
 
