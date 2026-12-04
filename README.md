@@ -5,7 +5,7 @@
 
 ### ✦ About My Work
 
-I'm a student at the American University of Phnom Penh, in an IT Management and Computer Science dual degree with Fort Hays State University. I like building web apps and automations, especially tools that work in Khmer. I'm looking for an internship where I can learn and contribute.
+I'm a student at the American University of Phnom Penh, in an IT Management and Computer Science dual degree with Fort Hays State University. I like building web apps and automations, especially tools that work in Khmer.
 
 <br>
 
